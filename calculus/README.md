@@ -18,3 +18,5 @@ This houses my AP Calculus AB notes that were done for the sake of self-studying
 ### ![Generalizations of the Product Rule](/calculus/renderable/Generalizations%20of%20the%20Product%20Rule.pdf)
 
 ### ![Interesting Proof with a Constant Function](/calculus/renderable/f%20is%20constant%20on%20[a,%20b].pdf)
+
+### ![Curve Sketching Example](/calculus/renderable/Curve%20Sketching%20Example.pdf)
